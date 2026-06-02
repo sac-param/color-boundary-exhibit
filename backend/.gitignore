@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+venv/
+__pycache__/
+*.pyc
+
+# frontend build
+dist/
+build/
+
+# backend generated files
+backend/captures/
+backend/debug/
+
+# env files
+.env
+.env.local
+.env.*.local
+
+# editor/system
+.vscode/
+.DS_Store
+Thumbs.db
